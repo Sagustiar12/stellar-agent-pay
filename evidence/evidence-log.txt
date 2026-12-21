@@ -1,0 +1,133 @@
+=== Stellar Agent Pay — testnet evidence run ===
+Agent wallet: GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA (created)
+Explorer: https://stellar.expert/explorer/testnet/account/GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA
+Funded via Friendbot. Balance: 10000.0000000 XLM
+Merchant contact "warung-kopi": GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J
+Merchant balance before: 10000.0000000 XLM
+
+--- Approved payment (EN) ---
+> send 5 XLM to warung-kopi for coffee
+{
+  "sent": true,
+  "amount": "5",
+  "destination": "GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+  "via": "contact:warung-kopi",
+  "memo": "coffee",
+  "hash": "d02c663ede3cf885b619a15a89a27405a6ed21951c4e266e86b62492c52601cd",
+  "ledger": 6291708,
+  "createdAccount": false,
+  "memoTruncated": false,
+  "explorer": "https://stellar.expert/explorer/testnet/tx/d02c663ede3cf885b619a15a89a27405a6ed21951c4e266e86b62492c52601cd",
+  "spentTodayXlm": "5",
+  "dailyBudgetXlm": "100"
+}
+Verified on Horizon: successful=true ledger=function () { var t = this, e = arguments; return new Promise(function (r, o) { var a = n.apply(t, e); function _next(n) { asyncGeneratorStep(a, r, o, _next, _throw, "next", n); } function _throw(n) { asyncGeneratorStep(a, r, o, _next, _throw, "throw", n); } _next(void 0); }); }
+
+--- Indonesian payment (ID) ---
+> kirim 2,5 ke warung-kopi buat bayar kopi
+{
+  "sent": true,
+  "amount": "2.5",
+  "destination": "GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+  "via": "contact:warung-kopi",
+  "memo": "bayar kopi",
+  "hash": "144dc05433b985e5ba7ab1b68d5c77983a9e697a71dde83316665a276f9a5aa7",
+  "ledger": 6291709,
+  "createdAccount": false,
+  "memoTruncated": false,
+  "explorer": "https://stellar.expert/explorer/testnet/tx/144dc05433b985e5ba7ab1b68d5c77983a9e697a71dde83316665a276f9a5aa7",
+  "spentTodayXlm": "7.5",
+  "dailyBudgetXlm": "100"
+}
+Verified on Horizon: successful=true ledger=function () { var t = this, e = arguments; return new Promise(function (r, o) { var a = n.apply(t, e); function _next(n) { asyncGeneratorStep(a, r, o, _next, _throw, "next", n); } function _throw(n) { asyncGeneratorStep(a, r, o, _next, _throw, "throw", n); } _next(void 0); }); }
+
+--- Policy denial (over cap) ---
+> send 500 XLM to warung-kopi for a franchise
+{
+  "denied": true,
+  "reasons": [
+    "Amount 500 XLM exceeds the per-payment cap of 25 XLM."
+  ]
+}
+
+--- Confirmation-gated payment ---
+> pay 15 XLM to warung-kopi for catering
+(human confirmed: yes)
+{
+  "sent": true,
+  "amount": "15",
+  "destination": "GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+  "via": "contact:warung-kopi",
+  "memo": "catering",
+  "hash": "0f85e74edeffc95d0af83c6a71b6c33f8228b4d0e0c1c20aac715c877e8fa0dd",
+  "ledger": 6291710,
+  "createdAccount": false,
+  "memoTruncated": false,
+  "explorer": "https://stellar.expert/explorer/testnet/tx/0f85e74edeffc95d0af83c6a71b6c33f8228b4d0e0c1c20aac715c877e8fa0dd",
+  "spentTodayXlm": "22.5",
+  "dailyBudgetXlm": "100"
+}
+Verified on Horizon: successful=true ledger=function () { var t = this, e = arguments; return new Promise(function (r, o) { var a = n.apply(t, e); function _next(n) { asyncGeneratorStep(a, r, o, _next, _throw, "next", n); } function _throw(n) { asyncGeneratorStep(a, r, o, _next, _throw, "throw", n); } _next(void 0); }); }
+
+--- Balance check ---
+> cek saldo
+{
+  "publicKey": "GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+  "balance": "9977.4999700",
+  "explorer": "https://stellar.expert/explorer/testnet/account/GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA"
+}
+
+--- History ---
+> riwayat transaksi
+{
+  "publicKey": "GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+  "payments": [
+    {
+      "id": "27022688685957121",
+      "type": "payment",
+      "from": "GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+      "to": "GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+      "amount": "15.0000000",
+      "asset": "XLM",
+      "createdAt": "2026-12-17T04:36:44Z",
+      "txHash": "0f85e74edeffc95d0af83c6a71b6c33f8228b4d0e0c1c20aac715c877e8fa0dd",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/0f85e74edeffc95d0af83c6a71b6c33f8228b4d0e0c1c20aac715c877e8fa0dd"
+    },
+    {
+      "id": "27022684390965249",
+      "type": "payment",
+      "from": "GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+      "to": "GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+      "amount": "2.5000000",
+      "asset": "XLM",
+      "createdAt": "2026-12-17T04:36:39Z",
+      "txHash": "144dc05433b985e5ba7ab1b68d5c77983a9e697a71dde83316665a276f9a5aa7",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/144dc05433b985e5ba7ab1b68d5c77983a9e697a71dde83316665a276f9a5aa7"
+    },
+    {
+      "id": "27022680095997953",
+      "type": "payment",
+      "from": "GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+      "to": "GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+      "amount": "5.0000000",
+      "asset": "XLM",
+      "createdAt": "2026-12-17T04:36:34Z",
+      "txHash": "d02c663ede3cf885b619a15a89a27405a6ed21951c4e266e86b62492c52601cd",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/d02c663ede3cf885b619a15a89a27405a6ed21951c4e266e86b62492c52601cd"
+    },
+    {
+      "id": "27022499707396097",
+      "type": "create_account",
+      "from": "GAIH3ULLFQ4DGSECF2AR555KZ4KNDGEKN4AFI4SU2M7B43MGK3QJZNSR",
+      "to": "GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+      "amount": "10000.0000000",
+      "asset": ":",
+      "createdAt": "2026-12-17T04:33:04Z",
+      "txHash": "ad398dd705405027dced6ca2801eb568ab0cfc5e5fe3a8149e3b985a7eeacb2e",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/ad398dd705405027dced6ca2801eb568ab0cfc5e5fe3a8149e3b985a7eeacb2e"
+    }
+  ]
+}
+
+Agent balance after: 9977.4999700 XLM
+Merchant balance after: 10022.5000000 XLM

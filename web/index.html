@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Stellar Agent Pay — policy-guarded agent wallet (testnet)</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">✦</div>
+    <div>
+      <h1>Stellar Agent Pay</h1>
+      <p class="tagline">Tell your agent what to pay. Your policy decides if it may.</p>
+    </div>
+  </div>
+  <span class="badge">TESTNET</span>
+</header>
+
+<main>
+  <section class="card wallet-card">
+    <h2>Agent wallet</h2>
+    <div class="row"><span class="label">Address</span><code id="address" class="mono">—</code></div>
+    <div class="row"><span class="label">Balance</span><strong id="balance">—</strong></div>
+    <div class="row actions">
+      <button id="fundBtn">Fund via Friendbot</button>
+      <button id="newWalletBtn" class="ghost">New wallet</button>
+      <a id="explorerLink" href="#" target="_blank" rel="noopener">View on explorer ↗</a>
+    </div>
+    <p class="note">Testnet only. The key lives in your browser's local storage and can never touch real funds — this build is pinned to the Stellar test network.</p>
+  </section>
+
+  <section class="card command-card">
+    <h2>Talk to your agent</h2>
+    <div class="command-box">
+      <input id="commandInput" type="text" placeholder='e.g. send 5 XLM to warung-kopi for coffee' autocomplete="off" />
+      <button id="runBtn">Run</button>
+    </div>
+    <div class="chips">
+      <button class="chip" data-cmd="send 5 XLM to warung-kopi for coffee">send 5 XLM to warung-kopi for coffee</button>
+      <button class="chip" data-cmd="kirim 2,5 ke warung-kopi buat bayar kopi">kirim 2,5 ke warung-kopi buat bayar kopi</button>
+      <button class="chip" data-cmd="pay 15 XLM to warung-kopi for catering">pay 15 XLM to warung-kopi for catering</button>
+      <button class="chip" data-cmd="send 500 XLM to warung-kopi for a franchise">send 500 XLM to warung-kopi… (blocked)</button>
+      <button class="chip" data-cmd="cek saldo">cek saldo</button>
+      <button class="chip" data-cmd="riwayat transaksi">riwayat transaksi</button>
+    </div>
+    <div id="result" class="result" aria-live="polite"></div>
+  </section>
+
+  <section class="card policy-card">
+    <h2>Spending policy</h2>
+    <div class="policy-grid">
+      <label>Per-payment cap (XLM)<input id="perTxCap" type="number" min="0" step="1" /></label>
+      <label>Daily budget (XLM)<input id="dailyBudget" type="number" min="0" step="1" /></label>
+      <label>Auto-approve up to (XLM)<input id="autoApprove" type="number" min="0" step="1" /></label>
+    </div>
+    <div class="meter">
+      <div class="meter-head"><span>Spent today</span><span id="spentLabel">0 / 100 XLM</span></div>
+      <div class="meter-bar"><div id="spentFill"></div></div>
+    </div>
+    <p class="note">Payments above the auto-approve limit ask for your confirmation. Anything above the cap or budget is refused before signing — and every decision is written to the audit trail.</p>
+  </section>
+
+  <section class="card contacts-card">
+    <h2>Contacts</h2>
+    <ul id="contactList" class="contacts"></ul>
+    <div class="contact-form">
+      <input id="contactName" type="text" placeholder="name (e.g. warung-kopi)" />
+      <input id="contactAddress" type="text" placeholder="G… address" class="mono" />
+      <button id="addContactBtn">Add</button>
+    </div>
+    <button id="demoMerchantBtn" class="ghost">Create + fund a demo merchant</button>
+  </section>
+
+  <section class="card history-card">
+    <h2>Recent payments</h2>
+    <table>
+      <thead><tr><th>When</th><th>Direction</th><th>Amount</th><th>Tx</th></tr></thead>
+      <tbody id="historyBody"><tr><td colspan="4" class="muted">No payments yet.</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="card audit-card">
+    <h2>Audit trail</h2>
+    <ol id="auditList" class="audit"></ol>
+  </section>
+</main>
+
+<footer>
+  <p>Stellar Agent Pay · Stellar Hacks: Full Orbit · Testnet demo — payments settle on the Stellar test network and are verifiable on Horizon.</p>
+</footer>
+
+<script src="dist/app.bundle.js"></script>
+</body>
+</html>

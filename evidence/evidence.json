@@ -1,0 +1,205 @@
+{
+  "network": "Stellar testnet",
+  "ranAt": "2026-12-17T04:36:29.887Z",
+  "agentWallet": "GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+  "agentExplorer": "https://stellar.expert/explorer/testnet/account/GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+  "merchantWallet": "GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+  "merchantExplorer": "https://stellar.expert/explorer/testnet/account/GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+  "steps": [
+    {
+      "title": "Approved payment (EN)",
+      "sentence": "send 5 XLM to warung-kopi for coffee",
+      "intent": {
+        "type": "send",
+        "raw": "send 5 XLM to warung-kopi for coffee",
+        "amount": "5",
+        "destination": "warung-kopi",
+        "destinationIsAddress": false,
+        "memo": "coffee"
+      },
+      "result": {
+        "sent": true,
+        "amount": "5",
+        "destination": "GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+        "via": "contact:warung-kopi",
+        "memo": "coffee",
+        "hash": "d02c663ede3cf885b619a15a89a27405a6ed21951c4e266e86b62492c52601cd",
+        "ledger": 6291708,
+        "createdAccount": false,
+        "memoTruncated": false,
+        "explorer": "https://stellar.expert/explorer/testnet/tx/d02c663ede3cf885b619a15a89a27405a6ed21951c4e266e86b62492c52601cd",
+        "spentTodayXlm": "5",
+        "dailyBudgetXlm": "100"
+      },
+      "verification": {
+        "hash": "d02c663ede3cf885b619a15a89a27405a6ed21951c4e266e86b62492c52601cd",
+        "successful": true,
+        "ledger": 6291708,
+        "createdAt": "2026-12-17T04:36:34Z",
+        "feeCharged": "100",
+        "operationCount": 1,
+        "explorer": "https://stellar.expert/explorer/testnet/tx/d02c663ede3cf885b619a15a89a27405a6ed21951c4e266e86b62492c52601cd"
+      }
+    },
+    {
+      "title": "Indonesian payment (ID)",
+      "sentence": "kirim 2,5 ke warung-kopi buat bayar kopi",
+      "intent": {
+        "type": "send",
+        "raw": "kirim 2,5 ke warung-kopi buat bayar kopi",
+        "amount": "2.5",
+        "destination": "warung-kopi",
+        "destinationIsAddress": false,
+        "memo": "bayar kopi"
+      },
+      "result": {
+        "sent": true,
+        "amount": "2.5",
+        "destination": "GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+        "via": "contact:warung-kopi",
+        "memo": "bayar kopi",
+        "hash": "144dc05433b985e5ba7ab1b68d5c77983a9e697a71dde83316665a276f9a5aa7",
+        "ledger": 6291709,
+        "createdAccount": false,
+        "memoTruncated": false,
+        "explorer": "https://stellar.expert/explorer/testnet/tx/144dc05433b985e5ba7ab1b68d5c77983a9e697a71dde83316665a276f9a5aa7",
+        "spentTodayXlm": "7.5",
+        "dailyBudgetXlm": "100"
+      },
+      "verification": {
+        "hash": "144dc05433b985e5ba7ab1b68d5c77983a9e697a71dde83316665a276f9a5aa7",
+        "successful": true,
+        "ledger": 6291709,
+        "createdAt": "2026-12-17T04:36:39Z",
+        "feeCharged": "100",
+        "operationCount": 1,
+        "explorer": "https://stellar.expert/explorer/testnet/tx/144dc05433b985e5ba7ab1b68d5c77983a9e697a71dde83316665a276f9a5aa7"
+      }
+    },
+    {
+      "title": "Policy denial (over cap)",
+      "sentence": "send 500 XLM to warung-kopi for a franchise",
+      "intent": {
+        "type": "send",
+        "raw": "send 500 XLM to warung-kopi for a franchise",
+        "amount": "500",
+        "destination": "warung-kopi",
+        "destinationIsAddress": false,
+        "memo": "a franchise"
+      },
+      "result": {
+        "denied": true,
+        "reasons": [
+          "Amount 500 XLM exceeds the per-payment cap of 25 XLM."
+        ]
+      }
+    },
+    {
+      "title": "Confirmation-gated payment",
+      "sentence": "pay 15 XLM to warung-kopi for catering",
+      "intent": {
+        "type": "send",
+        "raw": "pay 15 XLM to warung-kopi for catering",
+        "amount": "15",
+        "destination": "warung-kopi",
+        "destinationIsAddress": false,
+        "memo": "catering"
+      },
+      "result": {
+        "sent": true,
+        "amount": "15",
+        "destination": "GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+        "via": "contact:warung-kopi",
+        "memo": "catering",
+        "hash": "0f85e74edeffc95d0af83c6a71b6c33f8228b4d0e0c1c20aac715c877e8fa0dd",
+        "ledger": 6291710,
+        "createdAccount": false,
+        "memoTruncated": false,
+        "explorer": "https://stellar.expert/explorer/testnet/tx/0f85e74edeffc95d0af83c6a71b6c33f8228b4d0e0c1c20aac715c877e8fa0dd",
+        "spentTodayXlm": "22.5",
+        "dailyBudgetXlm": "100"
+      },
+      "verification": {
+        "hash": "0f85e74edeffc95d0af83c6a71b6c33f8228b4d0e0c1c20aac715c877e8fa0dd",
+        "successful": true,
+        "ledger": 6291710,
+        "createdAt": "2026-12-17T04:36:44Z",
+        "feeCharged": "100",
+        "operationCount": 1,
+        "explorer": "https://stellar.expert/explorer/testnet/tx/0f85e74edeffc95d0af83c6a71b6c33f8228b4d0e0c1c20aac715c877e8fa0dd"
+      }
+    },
+    {
+      "title": "Balance check",
+      "sentence": "cek saldo",
+      "intent": {
+        "type": "balance",
+        "raw": "cek saldo"
+      },
+      "result": {
+        "publicKey": "GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+        "balance": "9977.4999700",
+        "explorer": "https://stellar.expert/explorer/testnet/account/GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA"
+      }
+    },
+    {
+      "title": "History",
+      "sentence": "riwayat transaksi",
+      "intent": {
+        "type": "history",
+        "raw": "riwayat transaksi"
+      },
+      "result": {
+        "publicKey": "GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+        "payments": [
+          {
+            "id": "27022688685957121",
+            "type": "payment",
+            "from": "GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+            "to": "GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+            "amount": "15.0000000",
+            "asset": "XLM",
+            "createdAt": "2026-12-17T04:36:44Z",
+            "txHash": "0f85e74edeffc95d0af83c6a71b6c33f8228b4d0e0c1c20aac715c877e8fa0dd",
+            "explorer": "https://stellar.expert/explorer/testnet/tx/0f85e74edeffc95d0af83c6a71b6c33f8228b4d0e0c1c20aac715c877e8fa0dd"
+          },
+          {
+            "id": "27022684390965249",
+            "type": "payment",
+            "from": "GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+            "to": "GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+            "amount": "2.5000000",
+            "asset": "XLM",
+            "createdAt": "2026-12-17T04:36:39Z",
+            "txHash": "144dc05433b985e5ba7ab1b68d5c77983a9e697a71dde83316665a276f9a5aa7",
+            "explorer": "https://stellar.expert/explorer/testnet/tx/144dc05433b985e5ba7ab1b68d5c77983a9e697a71dde83316665a276f9a5aa7"
+          },
+          {
+            "id": "27022680095997953",
+            "type": "payment",
+            "from": "GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+            "to": "GD3LHUSD7CUZUPZQIFW3CV2CHEHHYG2XM3TIYSS64MZ2XOZ4OUPZRD3J",
+            "amount": "5.0000000",
+            "asset": "XLM",
+            "createdAt": "2026-12-17T04:36:34Z",
+            "txHash": "d02c663ede3cf885b619a15a89a27405a6ed21951c4e266e86b62492c52601cd",
+            "explorer": "https://stellar.expert/explorer/testnet/tx/d02c663ede3cf885b619a15a89a27405a6ed21951c4e266e86b62492c52601cd"
+          },
+          {
+            "id": "27022499707396097",
+            "type": "create_account",
+            "from": "GAIH3ULLFQ4DGSECF2AR555KZ4KNDGEKN4AFI4SU2M7B43MGK3QJZNSR",
+            "to": "GCGR4KI5SORCQYPMZNVHNTMLTONZTKRFM7NKFFMZDI5ZFMBT6V2I5DDA",
+            "amount": "10000.0000000",
+            "asset": ":",
+            "createdAt": "2026-12-17T04:33:04Z",
+            "txHash": "ad398dd705405027dced6ca2801eb568ab0cfc5e5fe3a8149e3b985a7eeacb2e",
+            "explorer": "https://stellar.expert/explorer/testnet/tx/ad398dd705405027dced6ca2801eb568ab0cfc5e5fe3a8149e3b985a7eeacb2e"
+          }
+        ]
+      }
+    }
+  ],
+  "agentBalanceAfter": "9977.4999700",
+  "merchantBalanceAfter": "10022.5000000"
+}

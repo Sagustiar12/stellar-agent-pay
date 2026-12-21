@@ -1,0 +1,6 @@
+node_modules/
+.agentpay/
+web/dist/
+video/node_modules/
+video/out/
+*.log

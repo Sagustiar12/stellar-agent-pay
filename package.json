@@ -1,0 +1,27 @@
+{
+  "name": "stellar-agent-pay",
+  "version": "1.0.0",
+  "description": "Policy-guarded natural-language payment agent wallet for Stellar (testnet demo). Tell your agent what to pay; it checks your spending policy, executes on Stellar, and keeps an audit trail.",
+  "type": "module",
+  "main": "src/agent.js",
+  "bin": {
+    "agentpay": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "demo": "node scripts/build-web.mjs && node server.js",
+    "build:web": "node scripts/build-web.mjs",
+    "evidence": "node scripts/run-evidence.mjs"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.3.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "puppeteer-core": "^26.2.0"
+  }
+}

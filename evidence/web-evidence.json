@@ -1,0 +1,44 @@
+{
+  "ranAt": "2026-12-17T04:47:56.409Z",
+  "steps": [],
+  "webWallet": "GBC2SHNTU5W5MNNMK545KCK6L5F47O4TEJJ5R32NUG5YVOAQLUI2CNHB",
+  "balanceAfter": "9,980 XLM",
+  "historyRows": [
+    "12/17/2026, 4:48:19 AM → sent 5.0000000 XLM a0d7cb0095bd…",
+    "12/17/2026, 4:48:09 AM ← received 10000.0000000 XLM ccd238508a37…"
+  ],
+  "auditTrail": [
+    "04:48:29 payment_sent — 17c71ec24a3e…",
+    "04:48:22 confirmation",
+    "04:48:22 policy_decision — needs_confirmation",
+    "04:48:22 command",
+    "04:48:21 policy_decision — denied",
+    "04:48:21 command",
+    "04:48:19 payment_sent — a0d7cb0095bd…",
+    "04:48:16 policy_decision — approved",
+    "04:48:16 command",
+    "04:48:14 demo_merchant_created",
+    "04:48:10 funded",
+    "04:47:58 wallet_created"
+  ],
+  "verifications": [
+    {
+      "hash": "a0d7cb0095bd270d52da11b9ca452959deeb9ea2f0d49a1e973c66052a5e5b2d",
+      "successful": true,
+      "ledger": 6291849,
+      "createdAt": "2026-12-17T04:48:19Z",
+      "feeCharged": "100",
+      "operationCount": 1,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/a0d7cb0095bd270d52da11b9ca452959deeb9ea2f0d49a1e973c66052a5e5b2d"
+    },
+    {
+      "hash": "ccd238508a37c395ff081a10750f5a96b63c6739d6fa63f365dbf502d2b9aaef",
+      "successful": true,
+      "ledger": 6291847,
+      "createdAt": "2026-12-17T04:48:09Z",
+      "feeCharged": "100",
+      "operationCount": 1,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/ccd238508a37c395ff081a10750f5a96b63c6739d6fa63f365dbf502d2b9aaef"
+    }
+  ]
+}
